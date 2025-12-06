@@ -1,0 +1,8 @@
+{
+  "name": "RoadGuard AI",
+  "description": "Real-time pothole detection, sizing, and mapping using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
